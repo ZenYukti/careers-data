@@ -1,72 +1,7 @@
 {
     "version": 1,
-    "updated_at": "2026-12-04T21:38:26.442854+00:00",
+    "updated_at": "2026-12-05T13:42:44.392764+00:00",
     "jobs": [
-        {
-            "company": "Microsoft",
-            "role": "Software Engineering",
-            "location": "India",
-            "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-27T22:12:12.530567Z"
-        },
-        {
-            "company": "Amazon",
-            "role": "Software Development Engineer I",
-            "location": "Hyderabad, India",
-            "apply_url": "https://www.amazon.jobs/jobs/10580013/apply",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-27T22:12:12.530601Z"
-        },
-        {
-            "company": "Apple",
-            "role": "Junior Software Development Engineer in Test - Retail Engineering - IS&T",
-            "location": "Bengaluru, India",
-            "apply_url": "https://jobs.apple.com/en-us/details/200682312-0321",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-27T22:12:12.530628Z"
-        },
-        {
-            "company": "Niural",
-            "role": "Implementation Data Analyst",
-            "location": "India",
-            "apply_url": "https://jobs.ashbyhq.com/Niural/381e81e0-fea2-46e3-bef1-9335ddfc07e9/application",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-27T22:12:35.676319Z"
-        },
-        {
-            "company": "Aero Technology",
-            "role": "Developer Support Engineer (Night Shift)",
-            "location": "Pune, India",
-            "apply_url": "https://jobs.lever.co/aeratechnology/276feffb-4ea8-4d17-a866-39e1c088b672",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-28T13:27:46.539903Z"
-        },
         {
             "company": "Amazon",
             "role": "Software Development Engineer I",
@@ -2055,6 +1990,71 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-04T21:38:18.389714Z"
+        },
+        {
+            "company": "Microsoft",
+            "role": "Software Engineering",
+            "location": "India",
+            "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-05T13:37:52.959618Z"
+        },
+        {
+            "company": "Amazon",
+            "role": "Software Development Engineer I",
+            "location": "Hyderabad, India",
+            "apply_url": "https://www.amazon.jobs/jobs/10580013/apply",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-05T13:37:52.959671Z"
+        },
+        {
+            "company": "Apple",
+            "role": "Junior Software Development Engineer in Test - Retail Engineering - IS&T",
+            "location": "Bengaluru, India",
+            "apply_url": "https://jobs.apple.com/en-us/details/200682312-0321",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-05T13:37:52.959712Z"
+        },
+        {
+            "company": "Niural",
+            "role": "Implementation Data Analyst",
+            "location": "India",
+            "apply_url": "https://jobs.ashbyhq.com/Niural/381e81e0-fea2-46e3-bef1-9335ddfc07e9/application",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-05T13:38:13.231462Z"
+        },
+        {
+            "company": "Aero Technology",
+            "role": "Developer Support Engineer (Night Shift)",
+            "location": "Pune, India",
+            "apply_url": "https://jobs.lever.co/aeratechnology/276feffb-4ea8-4d17-a866-39e1c088b672",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-05T13:38:44.696892Z"
         }
     ]
 }
