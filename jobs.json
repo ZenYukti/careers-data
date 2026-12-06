@@ -1,59 +1,7 @@
 {
     "version": 1,
-    "updated_at": "2026-12-06T13:53:04.570907+00:00",
+    "updated_at": "2026-12-06T21:27:19.648428+00:00",
     "jobs": [
-        {
-            "company": "Apple",
-            "role": "Software Engineer - AI & Data Platforms",
-            "location": "Hyderabad, India",
-            "apply_url": "https://jobs.apple.com/en-us/details/200696143-1052",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-29T21:24:23.507357Z"
-        },
-        {
-            "company": "Capco",
-            "role": "Java Backend Developer - Vadodara/ Pune",
-            "location": "India - Pune",
-            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8230093",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-29T21:24:42.446130Z"
-        },
-        {
-            "company": "Capco",
-            "role": "Java Backend Visa",
-            "location": "India - Pune",
-            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8333164",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-29T21:24:42.446149Z"
-        },
-        {
-            "company": "Capco",
-            "role": "React.js frontend developer",
-            "location": "India - Bengaluru",
-            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8028031",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-11-29T21:24:42.446974Z"
-        },
         {
             "company": "Capco",
             "role": "DevOps Full Stack Developer",
@@ -1977,6 +1925,19 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-06T13:51:48.264450Z"
+        },
+        {
+            "company": "Apple",
+            "role": "Software Engineer - AI & Data Platforms",
+            "location": "Hyderabad, India",
+            "apply_url": "https://jobs.apple.com/en-us/details/200696143-1052",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-06T21:25:03.212493Z"
         }
     ]
 }
