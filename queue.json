@@ -1,5 +1,19 @@
 {
     "version": 1,
-    "updated_at": "2026-11-26T02:26:10.712959+00:00",
-    "jobs": []
+    "updated_at": "2026-12-07T10:02:19.145435+00:00",
+    "jobs": [
+        {
+            "company": "Stripe",
+            "role": "Software Engineer, New Grad",
+            "location": "Bengaluru",
+            "apply_url": "https://stripe.com/careers/listing/software-engineer-new-grad/8130876?utm_source=zenyukti&utm_campaign=zenyuktijobs",
+            "employment_type": "Full-time",
+            "eligibility": "2027 Batch Grads Only",
+            "stipend": "INR 50-60 LPA",
+            "deadline": null,
+            "description": null,
+            "priority": "High",
+            "discovered_at": "2026-12-07T10:02:19.145412Z"
+        }
+    ]
 }
