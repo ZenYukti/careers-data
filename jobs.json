@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated_at": "2026-12-07T16:10:28.012056+00:00",
+    "updated_at": "2026-12-08T03:09:45.801403+00:00",
     "jobs": [
         {
             "company": "Capco",
@@ -1899,6 +1899,19 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-07T15:59:37.093665Z"
+        },
+        {
+            "company": "Stripe",
+            "role": "Software Engineer - New Grad",
+            "location": "Bengaluru, India",
+            "apply_url": "https://stripe.com/jobs/search?gh_jid=8130876",
+            "employment_type": "New Grad",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-08T03:05:15.028819Z"
         }
     ]
 }
