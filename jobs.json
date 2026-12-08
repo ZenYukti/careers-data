@@ -1,33 +1,7 @@
 {
     "version": 1,
-    "updated_at": "2026-12-08T03:09:45.801403+00:00",
+    "updated_at": "2026-12-08T15:51:55.830756+00:00",
     "jobs": [
-        {
-            "company": "Capco",
-            "role": ".NET - Fullstack",
-            "location": "India - Bengaluru",
-            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8317891",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-01T04:02:37.439561Z"
-        },
-        {
-            "company": "GitLab",
-            "role": "Applied AI Engineer, Enterprise AI",
-            "location": "Bangalore, India",
-            "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-01T04:02:49.620781Z"
-        },
         {
             "company": "OpenGov",
             "role": "IT Systems Engineer",
@@ -1912,6 +1886,71 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-08T03:05:15.028819Z"
+        },
+        {
+            "company": "Capco",
+            "role": " Data Engineer ",
+            "location": "India - Bengaluru",
+            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8348966",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-08T15:48:12.620936Z"
+        },
+        {
+            "company": "Capco",
+            "role": "Java Full-Stack + GenAI Developer - Bengaluru",
+            "location": "India - Pune",
+            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8461908",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-08T15:48:12.621646Z"
+        },
+        {
+            "company": "Capco",
+            "role": ".NET - Fullstack",
+            "location": "India - Bengaluru",
+            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8317891",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-08T15:48:12.622034Z"
+        },
+        {
+            "company": "Commvault",
+            "role": "Gainsight Engineer",
+            "location": "Bangalore, India; Hyderbad, India",
+            "apply_url": "https://job-boards.greenhouse.io/commvault/jobs/5391562008",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-08T15:48:16.560708Z"
+        },
+        {
+            "company": "GitLab",
+            "role": "Enterprise Applications Developer, Enterprise AI",
+            "location": "Bangalore, India",
+            "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-08T15:48:29.335038Z"
         }
     ]
 }
