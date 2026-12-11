@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated_at": "2026-12-11T06:45:04.506752+00:00",
+    "updated_at": "2026-12-11T21:17:48.161387+00:00",
     "jobs": [
         {
             "company": "Encord",
@@ -1912,6 +1912,45 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-11T06:44:58.669016Z"
+        },
+        {
+            "company": "Anthropic",
+            "role": "Applied AI Architect, Cybersecurity",
+            "location": "Bangalore, India",
+            "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-11T21:14:15.228429Z"
+        },
+        {
+            "company": "Cohere Health",
+            "role": "Applied Scientist",
+            "location": "Hyderabad, Telangana, India",
+            "apply_url": "https://job-boards.greenhouse.io/coherehealth/jobs/8232385003",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-11T21:14:22.620337Z"
+        },
+        {
+            "company": "Endpoint Clinical",
+            "role": "Software Developer, Product",
+            "location": "Bengaluru, India",
+            "apply_url": "https://jobs.lever.co/endpointclinical/98889651-3d5e-48cc-9dc7-0b4248fd547f",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-11T21:15:49.277355Z"
         }
     ]
 }
