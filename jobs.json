@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated_at": "2026-12-12T20:00:00.010201+00:00",
+    "updated_at": "2026-12-13T05:20:50.524011+00:00",
     "jobs": [
         {
             "company": "Amazon",
@@ -1873,6 +1873,19 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-12T19:58:15.719267Z"
+        },
+        {
+            "company": "Google",
+            "role": "Software Engineer - Security/Privacy",
+            "location": "Hyderabad, India",
+            "apply_url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-13T05:18:32.844990Z"
         }
     ]
 }
