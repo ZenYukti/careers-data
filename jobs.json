@@ -1,20 +1,7 @@
 {
     "version": 1,
-    "updated_at": "2026-12-13T19:25:35.229129+00:00",
+    "updated_at": "2026-12-14T04:33:06.394933+00:00",
     "jobs": [
-        {
-            "company": "Apple",
-            "role": "Software Engineer - AI & Data Platforms",
-            "location": "Hyderabad, India",
-            "apply_url": "https://jobs.apple.com/en-us/details/200696143-1052",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-06T21:25:03.212493Z"
-        },
         {
             "company": "Capco",
             "role": "Full Stack developer ",
@@ -1847,6 +1834,19 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-13T19:24:05.034006Z"
+        },
+        {
+            "company": "Apple",
+            "role": "Software Engineer - AI & Data Platforms",
+            "location": "Hyderabad, India",
+            "apply_url": "https://jobs.apple.com/en-us/details/200696143-1052",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-14T04:28:59.591116Z"
         }
     ]
 }
