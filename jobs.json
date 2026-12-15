@@ -1,20 +1,7 @@
 {
     "version": 1,
-    "updated_at": "2026-12-14T21:27:29.874253+00:00",
+    "updated_at": "2026-12-15T10:58:27.527457+00:00",
     "jobs": [
-        {
-            "company": "Stripe",
-            "role": "Software Engineer - New Grad",
-            "location": "Bengaluru, India",
-            "apply_url": "https://stripe.com/jobs/search?gh_jid=8130876",
-            "employment_type": "New Grad",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-08T03:05:15.028819Z"
-        },
         {
             "company": "Capco",
             "role": " Data Engineer ",
@@ -1886,6 +1873,58 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-14T21:25:11.677468Z"
+        },
+        {
+            "company": "Google",
+            "role": "Software Engineer - PhD - Early Career - 2027",
+            "location": "Bengaluru, India",
+            "apply_url": "https://www.google.com/about/careers/applications/jobs/results/123199446065259206",
+            "employment_type": "New Grad",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-15T10:55:20.127954Z"
+        },
+        {
+            "company": "Stripe",
+            "role": "Software Engineer - New Grad",
+            "location": "Bengaluru, India",
+            "apply_url": "https://stripe.com/jobs/search?gh_jid=8130876",
+            "employment_type": "New Grad",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-15T10:55:20.128136Z"
+        },
+        {
+            "company": "Capco",
+            "role": "Java Backend + Power BI Developer - Pune/Vadodara",
+            "location": "India - Pune",
+            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8486970",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-15T10:55:53.580393Z"
+        },
+        {
+            "company": "Capco",
+            "role": "Mid Software Engineer – Power BI & Frontend Analytics - Pune/Vadodara",
+            "location": "India - Pune",
+            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8487143",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-15T10:55:53.580748Z"
         }
     ]
 }
