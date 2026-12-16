@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated_at": "2026-12-16T06:45:43.821864+00:00",
+    "updated_at": "2026-12-16T15:39:23.536116+00:00",
     "jobs": [
         {
             "company": "Commure",
@@ -1899,6 +1899,19 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-16T06:43:32.725958Z"
+        },
+        {
+            "company": "Capco",
+            "role": "Java Full Stack Developer ",
+            "location": "India - Mumbai",
+            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7621599",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-16T15:33:59.782143Z"
         }
     ]
 }
