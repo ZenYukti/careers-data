@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated_at": "2026-12-16T00:42:01.923622+00:00",
+    "updated_at": "2026-12-16T06:45:43.821864+00:00",
     "jobs": [
         {
             "company": "Commure",
@@ -1873,6 +1873,32 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-16T00:39:06.975495Z"
+        },
+        {
+            "company": "Capco",
+            "role": "Mid Full Stack Developer with JavaScript -Pune/Vadodara",
+            "location": "India - Pune",
+            "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8491673",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-16T06:43:21.348278Z"
+        },
+        {
+            "company": "Glean",
+            "role": "Software Engineer - Support Tools ",
+            "location": "Bangalore, India",
+            "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4536272005",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-16T06:43:32.725958Z"
         }
     ]
 }
