@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated_at": "2026-12-25T11:46:32.452120+00:00",
+    "updated_at": "2026-12-25T19:27:14.274230+00:00",
     "jobs": [
         {
             "company": "Encord",
@@ -1548,6 +1548,19 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2026-12-25T11:46:24.058687Z"
+        },
+        {
+            "company": "Endpoint Clinical",
+            "role": "2153469-Test Engineer",
+            "location": "Hyderabad, India",
+            "apply_url": "https://jobs.lever.co/endpointclinical/a545f716-7ab1-458b-a26b-8cd05ec06ade",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2026-12-25T19:25:37.902486Z"
         }
     ]
 }
