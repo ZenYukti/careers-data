@@ -1,20 +1,7 @@
 {
     "version": 1,
-    "updated_at": "2027-01-01T13:10:43.635840+00:00",
+    "updated_at": "2027-01-01T21:01:29.842137+00:00",
     "jobs": [
-        {
-            "company": "Endpoint Clinical",
-            "role": "2153469-Test Engineer",
-            "location": "Hyderabad, India",
-            "apply_url": "https://jobs.lever.co/endpointclinical/a545f716-7ab1-458b-a26b-8cd05ec06ade",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-25T19:25:37.902486Z"
-        },
         {
             "company": "Encord",
             "role": "DevOps Engineer",
@@ -1483,6 +1470,19 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2027-01-01T13:10:24.100830Z"
+        },
+        {
+            "company": "Endpoint Clinical",
+            "role": "2153469-Test Engineer",
+            "location": "Hyderabad, India",
+            "apply_url": "https://jobs.lever.co/endpointclinical/a545f716-7ab1-458b-a26b-8cd05ec06ade",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2027-01-01T20:59:06.122754Z"
         }
     ]
 }
