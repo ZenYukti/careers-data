@@ -1,85 +1,7 @@
 {
     "version": 1,
-    "updated_at": "2027-01-01T21:01:29.842137+00:00",
+    "updated_at": "2027-01-02T11:45:12.643655+00:00",
     "jobs": [
-        {
-            "company": "Encord",
-            "role": "DevOps Engineer",
-            "location": "India",
-            "apply_url": "https://jobs.ashbyhq.com/encord/4028d589-6973-42ab-919d-4b8e625b4913/application",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-26T11:12:38.175655Z"
-        },
-        {
-            "company": "Anthropic",
-            "role": "Applied AI Architect, Cybersecurity",
-            "location": "Bangalore, India",
-            "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-26T11:12:59.812158Z"
-        },
-        {
-            "company": "Cohere Health",
-            "role": "Applied Scientist",
-            "location": "Hyderabad, Telangana, India",
-            "apply_url": "https://job-boards.greenhouse.io/coherehealth/jobs/8232385003",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-26T11:13:10.553855Z"
-        },
-        {
-            "company": "Aero Technology",
-            "role": "Developer Support Engineer",
-            "location": "Pune, India",
-            "apply_url": "https://jobs.lever.co/aeratechnology/bb2c7c74-2a8b-4f20-b789-dcba863656aa",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-26T11:13:29.681942Z"
-        },
-        {
-            "company": "Endpoint Clinical",
-            "role": "Software Developer, Product",
-            "location": "Bengaluru, India",
-            "apply_url": "https://jobs.lever.co/endpointclinical/98889651-3d5e-48cc-9dc7-0b4248fd547f",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-26T11:13:54.273921Z"
-        },
-        {
-            "company": "Welo Global",
-            "role": "Associate Testing QA Engineer",
-            "location": "Gurgaon, India",
-            "apply_url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
-            "employment_type": "Full-time",
-            "eligibility": null,
-            "stipend": null,
-            "deadline": null,
-            "description": null,
-            "priority": "Normal",
-            "discovered_at": "2026-12-26T11:16:03.543276Z"
-        },
         {
             "company": "Microsoft",
             "role": "Software Engineering",
@@ -1483,6 +1405,71 @@
             "description": null,
             "priority": "Normal",
             "discovered_at": "2027-01-01T20:59:06.122754Z"
+        },
+        {
+            "company": "Encord",
+            "role": "DevOps Engineer",
+            "location": "India",
+            "apply_url": "https://jobs.ashbyhq.com/encord/4028d589-6973-42ab-919d-4b8e625b4913/application",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2027-01-02T11:41:01.015761Z"
+        },
+        {
+            "company": "Anthropic",
+            "role": "Applied AI Architect, Cybersecurity",
+            "location": "Bangalore, India",
+            "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2027-01-02T11:41:15.417657Z"
+        },
+        {
+            "company": "Cohere Health",
+            "role": "Applied Scientist",
+            "location": "Hyderabad, Telangana, India",
+            "apply_url": "https://job-boards.greenhouse.io/coherehealth/jobs/8232385003",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2027-01-02T11:41:24.884472Z"
+        },
+        {
+            "company": "Endpoint Clinical",
+            "role": "Software Developer, Product",
+            "location": "Bengaluru, India",
+            "apply_url": "https://jobs.lever.co/endpointclinical/98889651-3d5e-48cc-9dc7-0b4248fd547f",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2027-01-02T11:42:46.840410Z"
+        },
+        {
+            "company": "Welo Global",
+            "role": "Associate Testing QA Engineer",
+            "location": "Gurgaon, India",
+            "apply_url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
+            "employment_type": "Full-time",
+            "eligibility": null,
+            "stipend": null,
+            "deadline": null,
+            "description": null,
+            "priority": "Normal",
+            "discovered_at": "2027-01-02T11:44:51.202976Z"
         }
     ]
 }
